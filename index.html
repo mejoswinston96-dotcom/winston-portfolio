@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Winston Mejos — Aspiring Software Developer &amp; UI/UX Designer</title>
+  <meta name="description" content="Portfolio of an aspiring software developer and UI/UX designer. Web applications, database-driven systems and interface design. Open to internship opportunities.">
+  <meta name="theme-color" content="#F1EEE7">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Winston Mejos — Aspiring Software Developer & UI/UX Designer">
+  <meta property="og:description" content="Designing ideas. Developing experiences. Portfolio of a student developer and designer open to internships.">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2313110F'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' text-anchor='middle' fill='%23F1EEE7'%3EW%3C/text%3E%3C/svg%3E">
+
+  <script>
+    // Runs before paint: avoids a flash of the wrong theme and enables JS-only styles.
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.setAttribute('data-theme', t);
+        if (!sessionStorage.getItem('seen')) d.classList.add('show-loader');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Winston Mejos","jobTitle":"Aspiring Software Developer & UI/UX Designer","alumniOf":{"@type":"CollegeOrUniversity","name":"ICI College"},"address":{"@type":"PostalAddress","addressLocality":"Santa Maria","addressCountry":"PH"}}
+  </script>
+</head>
+<body data-view="clean">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Page-load transition (first visit per session only) -->
+  <div class="loader" aria-hidden="true"><span class="loader__mark" data-bind="initials">W.M</span></div>
+
+  <!-- Scroll progress -->
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <!-- Design-view column overlay -->
+  <div class="grid-overlay" aria-hidden="true">
+    <div class="wrap g"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#hero" aria-label="Home">
+        <span class="brand__mark" data-bind="initials">W.M</span>
+        <span class="brand__name" data-bind="name">Winston Mejos</span>
+      </a>
+
+      <nav class="nav__links" id="site-nav" aria-label="Primary">
+        <a href="#hero" data-nav="hero"><i>00</i>Home</a>
+        <a href="#about" data-nav="about"><i>01</i>About</a>
+        <a href="#projects" data-nav="projects"><i>02</i>Projects</a>
+        <a href="#skills" data-nav="skills"><i>03</i>Skills</a>
+        <a href="#process" data-nav="process"><i>04</i>Process</a>
+        <a href="#contact" data-nav="contact"><i>05</i>Contact</a>
+        <a class="btn btn--sm nav__resume" href="assets/resume.pdf" download data-resume>Download Resume <span class="arr" aria-hidden="true">↓</span></a>
+      </nav>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="wrap g hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal" data-d="Label / Mono 12" data-c="p.eyebrow">Portfolio — <span id="year-hero">2026</span></p>
+          <h1 id="hero-title" class="display reveal" data-d="Display / 116 / -2.5%" data-c="h1.display">
+            Designing <em>ideas.</em><br>Developing <span class="accent">experiences.</span>
+          </h1>
+          <p class="lead reveal" data-d="Body L / 20 / 1.55" data-c="p.lead">
+            I'm an aspiring software developer and UI/UX designer passionate about transforming ideas into functional, intuitive, and meaningful digital experiences.
+          </p>
+          <div class="hero__cta reveal" data-d="Buttons / Pill 48 / gap 12" data-c="div.hero__cta">
+            <a class="btn btn--primary" href="#projects">Explore my work <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#contact">Let's connect</a>
+          </div>
+          <p class="avail reveal" data-d="Status / Mono 12" data-c="p.avail">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-bind="availability">Open to internship opportunities</span>
+          </p>
+        </div>
+
+        <figure class="portrait reveal" data-d="Image / 4:5" data-c="figure.portrait">
+          <div class="portrait__frame">
+            <picture>
+              <source srcset="assets/img/hero.webp" type="image/webp">
+              <img src="assets/img/hero.jpg" alt="Portrait of Winston Mejos in a navy collared shirt" width="900" height="1125" fetchpriority="high">
+            </picture>
+            <span class="tick tick--tl" aria-hidden="true"></span>
+            <span class="tick tick--tr" aria-hidden="true"></span>
+            <span class="tick tick--bl" aria-hidden="true"></span>
+            <span class="tick tick--br" aria-hidden="true"></span>
+          </div>
+          <figcaption class="portrait__tags">
+            <span class="tag tag--a"><b>01</b> Developer</span>
+            <span class="tag tag--b"><b>02</b> Designer</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap hero__foot">
+        <p class="mono muted">Web &amp; software development · UI/UX design</p>
+        <a class="mono muted scrollcue" href="#about">Scroll <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap g">
+        <header class="section__head">
+          <p class="eyebrow reveal">01 / About</p>
+          <h2 id="about-title" class="h2 reveal" data-d="Heading / 72" data-c="h2.h2">A student, still building — on purpose.</h2>
+        </header>
+
+        <div class="about">
+          <blockquote class="pull reveal" data-d="Pull quote / Serif 40" data-c="blockquote.pull">
+            “I like the moment an idea stops being a sketch and starts being something you can click.”
+          </blockquote>
+
+          <div class="about__body reveal">
+            <p>I'm a technology student learning to build software the way a designer thinks about it: starting with the person who will use it. Most of my work so far lives in PHP, MySQL and C#, alongside a growing interest in interface design and front-end craft.</p>
+            <p>I'm early in my career, and I'd rather show you what I'm building and learning than oversell it. Each project below says what I worked on and what is still a concept. My capstone, a pet vaccination tracking system for a veterinary clinic, placed as runner-up.</p>
+            <p><strong>Design philosophy.</strong> Clarity first. If a screen needs explaining, it needs another pass.</p>
+            <p><strong>What I'm looking for.</strong> An internship in software development, web development, or UI/UX design, where I can contribute to a real team and learn from people who have shipped products.</p>
+          </div>
+
+          <dl class="facts reveal" id="facts" data-d="Spec list / Mono" data-c="dl.facts"></dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap g">
+        <header class="section__head">
+          <p class="eyebrow reveal">02 / Selected projects</p>
+          <h2 id="projects-title" class="h2 reveal" data-d="Heading / 72" data-c="h2.h2">Work, concepts and experiments.</h2>
+          <p class="section__note reveal">Status labels are honest: <b>Concept</b> means designed or proposed, not shipped.</p>
+        </header>
+        <div class="projects reveal" id="project-list" data-d="Index list / 3 rows" data-c="div.projects"></div>
+        <noscript><p class="section__note">Projects load with JavaScript. Please enable it, or email me for a project list.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap g">
+        <header class="section__head">
+          <p class="eyebrow reveal">03 / Toolkit</p>
+          <h2 id="skills-title" class="h2 reveal" data-d="Heading / 72" data-c="h2.h2">What I work with.</h2>
+          <p class="section__note reveal">No fake percentages. Hover or focus a tool to see how I use it and which projects it appears in.</p>
+        </header>
+
+        <div class="skills reveal">
+          <ul class="legend" aria-label="Status legend">
+            <li><span class="pip pip--build"></span>Building with</li>
+            <li><span class="pip pip--learn"></span>Learning</li>
+            <li><span class="pip pip--explore"></span>Exploring</li>
+          </ul>
+          <div class="skills__grid" id="skills-grid" data-d="Chip groups / 4" data-c="div.skills__grid"></div>
+          <noscript><p class="section__note">My toolkit: HTML, CSS, JavaScript, Bootstrap, PHP, CodeIgniter, MySQL, SQL Server, C#, Windows Forms, Figma, Visual Studio, VS Code, Git &amp; GitHub.</p></noscript>
+          <p class="readout" id="readout" aria-live="polite"><span class="mono muted">› select a tool</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="wrap g">
+        <header class="section__head">
+          <p class="eyebrow reveal">04 / Process</p>
+          <h2 id="process-title" class="h2 reveal" data-d="Heading / 72" data-c="h2.h2">How I build things.</h2>
+        </header>
+
+        <ol class="rail reveal" id="rail" data-d="Timeline / 5 steps" data-c="ol.rail">
+          <li class="step"><span class="step__n">01</span><div><h3>Understand</h3><p>Identify the problem, the users, and the requirements before touching any code or design file.</p></div></li>
+          <li class="step"><span class="step__n">02</span><div><h3>Plan</h3><p>Organize features, functionality and system structure: what exists, how it connects, what comes first.</p></div></li>
+          <li class="step"><span class="step__n">03</span><div><h3>Design</h3><p>Develop the interface and the user experience, from flows and wireframes to type, color and spacing.</p></div></li>
+          <li class="step"><span class="step__n">04</span><div><h3>Develop</h3><p>Implement the front end, back end and database, keeping the code readable enough to change later.</p></div></li>
+          <li class="step"><span class="step__n">05</span><div><h3>Test &amp; improve</h3><p>Evaluate functionality, fix issues, and refine the experience. Shipping is the start of improving.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap g">
+        <header class="section__head">
+          <p class="eyebrow reveal">05 / Contact</p>
+          <h2 id="contact-title" class="display display--md reveal" data-d="Display / 112" data-c="h2.display">Have a project or <em>opportunity</em> in mind?</h2>
+          <p class="lead reveal">I'm currently looking for internship opportunities where I can contribute, learn, and grow as a developer and designer.</p>
+        </header>
+
+        <div class="contact">
+          <div class="contact__links reveal" data-d="Copy + links" data-c="div.contact__links">
+            <button class="copy" id="copy-email" type="button">
+              <span class="mono muted">Email</span>
+              <span class="copy__value" id="email-text">your.email@example.com</span>
+              <span class="copy__action" id="copy-label">Copy</span>
+            </button>
+            <ul class="socials" id="socials"></ul>
+          </div>
+
+          <form class="form reveal" id="contact-form" novalidate data-d="Form / 3 fields" data-c="form#contact-form">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="e-name">
+              <p class="err" id="e-name" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+              <p class="err" id="e-email" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-msg">Message</label>
+              <textarea id="f-msg" name="message" rows="5" required minlength="10" aria-describedby="e-msg"></textarea>
+              <p class="err" id="e-msg" role="alert"></p>
+            </div>
+            <button class="btn btn--primary" type="submit">Send message <span class="arr" aria-hidden="true">→</span></button>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark" data-bind="initials">W.M</span>
+        <p class="muted"><span data-bind="name">Winston Mejos</span> · Aspiring software developer &amp; UI/UX designer</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#process">Process</a><a href="#contact">Contact</a>
+      </nav>
+      <ul class="socials socials--inline" id="socials-footer"></ul>
+      <div class="footer__legal">
+        <p class="mono muted">© <span id="year">2026</span> <span data-bind="name">Winston Mejos</span></p>
+        <a class="mono totop" href="#top" id="to-top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ DOCK: view + theme ============ -->
+  <div class="dock" role="group" aria-label="Display options">
+    <div class="seg" role="radiogroup" aria-label="Site view">
+      <button type="button" role="radio" aria-checked="true"  data-view-set="clean">Clean</button>
+      <button type="button" role="radio" aria-checked="false" data-view-set="design">Design</button>
+      <button type="button" role="radio" aria-checked="false" data-view-set="code">Code</button>
+    </div>
+    <button class="themebtn" id="theme-btn" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
