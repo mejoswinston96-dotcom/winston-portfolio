@@ -30,7 +30,7 @@ window.PORTFOLIO = {
   // Leave url '' until you have a real profile. Empty = shown as "add link".
   socials: [
     { label: 'LinkedIn', url: '' },   // e.g. 'https://www.linkedin.com/in/your-handle'
-    { label: 'GitHub',   url: '' },   // e.g. 'https://github.com/your-handle'
+    { label: 'GitHub',   url: 'https://github.com/mejoswinston96-dotcom' },
   ],
 
   // Optional: paste a Formspree (or similar) endpoint to make the contact form really send.
