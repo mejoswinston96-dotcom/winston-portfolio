@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="demo" content="1"><meta name="csrf-name" content="csrf_pos">
+  <meta name="csrf-hash" content="18ed2a87ec6162a670ea6687bf6f83fd">
+  <title>Change password · Agape Coffee POS</title>
+  <link rel="stylesheet" href="assets/css/pos.css">
+</head>
+<body>
+<header class="bar">
+  <a class="bar__brand" href="index.html">Agape <span>Coffee</span> POS</a>
+  <nav aria-label="Main">
+    <a href="index.html">POS</a>
+    <a href="orders.html">Orders</a>
+          <a href="menu.html">Menu</a>
+      <a href="inventory.html">Inventory<span class="pill" title="Items low on stock">1</span></a>
+      <a href="reports.html">Reports</a>
+      <a href="users.html">Users</a>
+      </nav>
+    <div class="bar__user">
+    <span>Store Admin · admin</span>
+    <a href="account.html">Password</a>
+    <form action="login.html" class="inline" method="post" accept-charset="utf-8">
+                           
+<button type="submit">Sign out</button></form>  </div>
+  </header>
+<main class="page" style="max-width:520px">
+  <div class="page__head"><h1>Change password</h1></div>
+  <div class="card">
+            <form action="account.html" method="post" accept-charset="utf-8">
+                                                                                                          
+      <div class="field"><label for="c">Current password</label><input id="c" name="current" type="password" required autocomplete="current-password"></div>
+      <div class="field"><label for="n">New password (8+ characters)</label><input id="n" name="new" type="password" required minlength="8" autocomplete="new-password"></div>
+      <div class="field"><label for="f">Confirm new password</label><input id="f" name="confirm" type="password" required minlength="8" autocomplete="new-password"></div>
+      <button class="btn" type="submit">Save password</button>
+    </form>  </div>
+</main>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="demo" content="1"><meta name="csrf-name" content="csrf_pos">
+  <meta name="csrf-hash" content="18ed2a87ec6162a670ea6687bf6f83fd">
+  <title>New item · Agape Coffee POS</title>
+  <link rel="stylesheet" href="assets/css/pos.css">
+</head>
+<body>
+<header class="bar">
+  <a class="bar__brand" href="index.html">Agape <span>Coffee</span> POS</a>
+  <nav aria-label="Main">
+    <a href="index.html">POS</a>
+    <a href="orders.html">Orders</a>
+          <a href="menu.html" class="on" aria-current="page">Menu</a>
+      <a href="inventory.html">Inventory<span class="pill" title="Items low on stock">1</span></a>
+      <a href="reports.html">Reports</a>
+      <a href="users.html">Users</a>
+      </nav>
+    <div class="bar__user">
+    <span>Store Admin · admin</span>
+    <a href="account.html">Password</a>
+    <form action="login.html" class="inline" method="post" accept-charset="utf-8">
+                                                                                 
+<button type="submit">Sign out</button></form>  </div>
+  </header>
+<main class="page" style="max-width:620px">
+  <div class="page__head"><h1>New item</h1><a class="btn btn--ghost" href="menu.html">Back</a></div>
+  <div class="card">
+        <form action="#" method="post" accept-charset="utf-8">
+         
+      <input type="hidden" name="id" value="0">
+      <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" maxlength="100" required value=""></div>
+      <div class="row">
+        <div class="field"><label for="cat">Category</label>
+          <select id="cat" name="category_id" required>
+                          <option value="1">Espresso</option>
+                          <option value="2">Cold Coffee</option>
+                          <option value="3">Non-Coffee</option>
+                          <option value="4">Pastries</option>
+            </select></div>
+        <div class="field"><label for="price">Price (₱)</label><input id="price" name="price" type="number" step="0.01" min="0.01" required value=""></div>
+      </div>
+      <div class="field"><label class="check"><input type="checkbox" name="track_stock" value="1" id="ts"> Track stock for this item (good for pastries and bottled drinks)</label></div>
+      <div class="row" id="stockrow">
+        <div class="field"><label for="stock">Opening stock</label><input id="stock" name="stock" type="number" min="0" value="0"></div>        <div class="field"><label for="low">Low-stock alert at</label><input id="low" name="low_stock_threshold" type="number" min="0" value="5"></div>
+      </div>
+            <button class="btn" type="submit">Save item</button>
+    </form>  </div>
+</main>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/demo.js"></script>
+</body>
+</html>

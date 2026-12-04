@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="demo" content="1"><meta name="csrf-name" content="csrf_pos">
+  <meta name="csrf-hash" content="18ed2a87ec6162a670ea6687bf6f83fd">
+  <title>Inventory · Agape Coffee POS</title>
+  <link rel="stylesheet" href="assets/css/pos.css">
+</head>
+<body>
+<header class="bar">
+  <a class="bar__brand" href="index.html">Agape <span>Coffee</span> POS</a>
+  <nav aria-label="Main">
+    <a href="index.html">POS</a>
+    <a href="orders.html">Orders</a>
+          <a href="menu.html">Menu</a>
+      <a href="inventory.html" class="on" aria-current="page">Inventory<span class="pill" title="Items low on stock">1</span></a>
+      <a href="reports.html">Reports</a>
+      <a href="users.html">Users</a>
+      </nav>
+    <div class="bar__user">
+    <span>Store Admin · admin</span>
+    <a href="account.html">Password</a>
+    <form action="login.html" class="inline" method="post" accept-charset="utf-8">
+                                          
+<button type="submit">Sign out</button></form>  </div>
+  </header>
+<main class="page">
+  <div class="page__head"><h1>Inventory</h1><a class="btn btn--ghost" href="inventory-log.html">Stock log</a></div>
+  <p class="muted">Only items with “Track stock” turned on appear here. Drinks that are made from ingredients are not tracked in this version.</p>
+  <div class="card scroll">
+            <table class="tbl">
+      <thead><tr><th>Item</th><th class="right">In stock</th><th>Status</th><th>Add stock</th><th>Recount</th></tr></thead>
+      <tbody>
+              <tr>
+          <td><b>Banana Bread</b><br><span class="muted small">Pastries</span></td>
+          <td class="right num"><b>4</b></td>
+          <td><span class="badge badge--low">Low</span></td>
+          <td>
+            <form action="#" class="row" style="flex-wrap:nowrap;min-width:230px" method="post" accept-charset="utf-8">
+                                                                                                 
+              <input type="hidden" name="product_id" value="12">
+              <input type="number" name="qty" min="1" required aria-label="Quantity to add for Banana Bread" placeholder="Qty" style="max-width:90px">
+              <input type="text" name="note" maxlength="200" aria-label="Note" placeholder="Note (optional)">
+              <button class="btn btn--sm" type="submit">Add</button>
+            </form>          </td>
+          <td>
+            <form action="#" class="row" style="flex-wrap:nowrap;min-width:190px" data-confirm="Set stock for Banana Bread to the counted number?" method="post" accept-charset="utf-8">
+                                                                                                                          
+              <input type="hidden" name="product_id" value="12">
+              <input type="number" name="count" min="0" required aria-label="Counted stock for Banana Bread" placeholder="Count" style="max-width:100px">
+              <button class="btn btn--ghost btn--sm" type="submit">Set</button>
+            </form>          </td>
+        </tr>
+              <tr>
+          <td><b>Blueberry Muffin</b><br><span class="muted small">Pastries</span></td>
+          <td class="right num"><b>15</b></td>
+          <td><span class="badge badge--ok">OK</span></td>
+          <td>
+            <form action="#" class="row" style="flex-wrap:nowrap;min-width:230px" method="post" accept-charset="utf-8">
+       
+              <input type="hidden" name="product_id" value="11">
+              <input type="number" name="qty" min="1" required aria-label="Quantity to add for Blueberry Muffin" placeholder="Qty" style="max-width:90px">
+              <input type="text" name="note" maxlength="200" aria-label="Note" placeholder="Note (optional)">
+              <button class="btn btn--sm" type="submit">Add</button>
+            </form>          </td>
+          <td>
+            <form action="#" class="row" style="flex-wrap:nowrap;min-width:190px" data-confirm="Set stock for Blueberry Muffin to the counted number?" method="post" accept-charset="utf-8">
+                         
+              <input type="hidden" name="product_id" value="11">
+              <input type="number" name="count" min="0" required aria-label="Counted stock for Blueberry Muffin" placeholder="Count" style="max-width:100px">
+              <button class="btn btn--ghost btn--sm" type="submit">Set</button>
+            </form>          </td>
+        </tr>
+              <tr>
+          <td><b>Butter Croissant</b><br><span class="muted small">Pastries</span></td>
+          <td class="right num"><b>20</b></td>
+          <td><span class="badge badge--ok">OK</span></td>
+          <td>
+            <form action="#" class="row" style="flex-wrap:nowrap;min-width:230px" method="post" accept-charset="utf-8">
+                                                                     
+              <input type="hidden" name="product_id" value="10">
+              <input type="number" name="qty" min="1" required aria-label="Quantity to add for Butter Croissant" placeholder="Qty" style="max-width:90px">
+              <input type="text" name="note" maxlength="200" aria-label="Note" placeholder="Note (optional)">
+              <button class="btn btn--sm" type="submit">Add</button>
+            </form>          </td>
+          <td>
+            <form action="#" class="row" style="flex-wrap:nowrap;min-width:190px" data-confirm="Set stock for Butter Croissant to the counted number?" method="post" accept-charset="utf-8">
+                                                                                
+              <input type="hidden" name="product_id" value="10">
+              <input type="number" name="count" min="0" required aria-label="Counted stock for Butter Croissant" placeholder="Count" style="max-width:100px">
+              <button class="btn btn--ghost btn--sm" type="submit">Set</button>
+            </form>          </td>
+        </tr>
+            </tbody>
+    </table>
+      </div>
+</main>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/demo.js"></script>
+</body>
+</html>

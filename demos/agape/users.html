@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="demo" content="1"><meta name="csrf-name" content="csrf_pos">
+  <meta name="csrf-hash" content="18ed2a87ec6162a670ea6687bf6f83fd">
+  <title>Users · Agape Coffee POS</title>
+  <link rel="stylesheet" href="assets/css/pos.css">
+</head>
+<body>
+<header class="bar">
+  <a class="bar__brand" href="index.html">Agape <span>Coffee</span> POS</a>
+  <nav aria-label="Main">
+    <a href="index.html">POS</a>
+    <a href="orders.html">Orders</a>
+          <a href="menu.html">Menu</a>
+      <a href="inventory.html">Inventory<span class="pill" title="Items low on stock">1</span></a>
+      <a href="reports.html">Reports</a>
+      <a href="users.html" class="on" aria-current="page">Users</a>
+      </nav>
+    <div class="bar__user">
+    <span>Store Admin · admin</span>
+    <a href="account.html">Password</a>
+    <form action="login.html" class="inline" method="post" accept-charset="utf-8">
+                                                                                                              
+<button type="submit">Sign out</button></form>  </div>
+  </header>
+<main class="page">
+  <div class="page__head"><h1>Users</h1></div>
+  <div class="card scroll">
+    <table class="tbl">
+      <thead><tr><th>Name</th><th>Username</th><th>Role</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+              <tr>
+          <td><b>Store Admin</b></td><td>admin</td><td>admin</td>
+          <td><span class="badge badge--ok">Active</span></td>
+          <td class="right nowrap">
+            <form action="#" class="inline" data-confirm="Reset the password for admin?" method="post" accept-charset="utf-8">
+                                                                                   
+<button class="btn btn--ghost btn--sm" type="submit">Reset password</button></form>                      </td>
+        </tr>
+              <tr>
+          <td><b>Sample Cashier</b></td><td>cashier</td><td>cashier</td>
+          <td><span class="badge badge--ok">Active</span></td>
+          <td class="right nowrap">
+            <form action="#" class="inline" data-confirm="Reset the password for cashier?" method="post" accept-charset="utf-8">
+                             
+<button class="btn btn--ghost btn--sm" type="submit">Reset password</button></form>                          <form action="#" class="inline" method="post" accept-charset="utf-8">
+           
+<button class="btn btn--ghost btn--sm" type="submit">Deactivate</button></form>                      </td>
+        </tr>
+            </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Add a user</h2>
+    <form action="#" autocomplete="off" method="post" accept-charset="utf-8">
+                                                                                                                  
+      <div class="row">
+        <div class="field"><label for="fn">Full name</label><input id="fn" name="full_name" type="text" maxlength="100" required></div>
+        <div class="field"><label for="un">Username</label><input id="un" name="username" type="text" maxlength="30" required autocapitalize="off"></div>
+        <div class="field"><label for="rl">Role</label><select id="rl" name="role"><option value="cashier">Cashier</option><option value="admin">Admin</option></select></div>
+        <div class="field"><label for="pw">Temporary password</label><input id="pw" name="password" type="text" minlength="8" required autocomplete="off"></div>
+      </div>
+      <button class="btn" type="submit">Create user</button>
+    </form>  </div>
+</main>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="demo" content="1"><meta name="csrf-name" content="csrf_pos">
+  <meta name="csrf-hash" content="18ed2a87ec6162a670ea6687bf6f83fd">
+  <title>Orders · Agape Coffee POS</title>
+  <link rel="stylesheet" href="assets/css/pos.css">
+</head>
+<body>
+<header class="bar">
+  <a class="bar__brand" href="index.html">Agape <span>Coffee</span> POS</a>
+  <nav aria-label="Main">
+    <a href="index.html">POS</a>
+    <a href="orders.html" class="on" aria-current="page">Orders</a>
+          <a href="menu.html">Menu</a>
+      <a href="inventory.html">Inventory<span class="pill" title="Items low on stock">1</span></a>
+      <a href="reports.html">Reports</a>
+      <a href="users.html">Users</a>
+      </nav>
+    <div class="bar__user">
+    <span>Store Admin · admin</span>
+    <a href="account.html">Password</a>
+    <form action="login.html" class="inline" method="post" accept-charset="utf-8">
+                                                                                                                            
+<button type="submit">Sign out</button></form>  </div>
+  </header>
+<main class="page">
+  <div class="page__head"><h1>Orders</h1></div>
+    <form method="get" action="orders.html" class="card row" style="margin-bottom:16px">
+    <div><label for="from">From</label><input id="from" type="date" name="from" value="2026-11-28"></div>
+    <div><label for="to">To</label><input id="to" type="date" name="to" value="2026-12-04"></div>
+    <div><label for="st">Status</label>
+      <select id="st" name="status"><option value="">All</option>
+        <option value="completed">Completed</option>
+        <option value="voided">Voided</option></select></div>
+    <div><label for="cs">Cashier</label>
+      <select id="cs" name="cashier"><option value="0">Everyone</option>
+        <option value="1">admin</option><option value="2">cashier</option></select></div>
+    <button class="btn" type="submit">Filter</button>
+  </form>
+  
+  <div class="card scroll">
+        <table class="tbl">
+      <thead><tr><th>Order</th><th>Time</th><th>Cashier</th><th>Payment</th><th class="right">Total</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0011</b></td>
+          <td class="nowrap">Dec 4, 2026 5:11 PM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱130.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-95.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0010</b></td>
+          <td class="nowrap">Dec 4, 2026 12:31 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱470.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-94.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0009</b></td>
+          <td class="nowrap">Dec 4, 2026 9:06 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱75.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-93.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0008</b></td>
+          <td class="nowrap">Dec 4, 2026 12:01 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱400.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-92.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0007</b></td>
+          <td class="nowrap">Dec 4, 2026 3:20 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱360.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-91.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0006</b></td>
+          <td class="nowrap">Dec 4, 2026 8:24 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱220.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-90.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0005</b></td>
+          <td class="nowrap">Dec 4, 2026 2:11 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱270.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-89.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0004</b></td>
+          <td class="nowrap">Dec 4, 2026 3:55 PM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱90.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-88.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0003</b></td>
+          <td class="nowrap">Dec 4, 2026 4:05 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱140.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-87.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0002</b></td>
+          <td class="nowrap">Dec 4, 2026 9:29 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱75.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-86.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261204-0001</b></td>
+          <td class="nowrap">Dec 4, 2026 1:59 PM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱230.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-85.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0014</b></td>
+          <td class="nowrap">Dec 3, 2026 8:32 AM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱400.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-84.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0013</b></td>
+          <td class="nowrap">Dec 3, 2026 11:08 AM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱195.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-83.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0012</b></td>
+          <td class="nowrap">Dec 3, 2026 2:42 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱135.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-82.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0011</b></td>
+          <td class="nowrap">Dec 3, 2026 11:11 AM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱140.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-81.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0010</b></td>
+          <td class="nowrap">Dec 3, 2026 1:19 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱270.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-80.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0009</b></td>
+          <td class="nowrap">Dec 3, 2026 2:45 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱90.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-79.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0008</b></td>
+          <td class="nowrap">Dec 3, 2026 9:23 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱390.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-78.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0007</b></td>
+          <td class="nowrap">Dec 3, 2026 4:06 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱360.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-77.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0006</b></td>
+          <td class="nowrap">Dec 3, 2026 2:37 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱225.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-76.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0005</b></td>
+          <td class="nowrap">Dec 3, 2026 11:58 AM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱236.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-75.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0004</b></td>
+          <td class="nowrap">Dec 3, 2026 10:38 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱176.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-74.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0003</b></td>
+          <td class="nowrap">Dec 3, 2026 8:00 AM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱280.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-73.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0002</b></td>
+          <td class="nowrap">Dec 3, 2026 3:22 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱270.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-72.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261203-0001</b></td>
+          <td class="nowrap">Dec 3, 2026 9:03 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱200.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-71.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0016</b></td>
+          <td class="nowrap">Dec 2, 2026 5:43 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱180.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-70.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0015</b></td>
+          <td class="nowrap">Dec 2, 2026 12:09 PM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱120.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-69.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0014</b></td>
+          <td class="nowrap">Dec 2, 2026 5:23 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱85.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-68.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0013</b></td>
+          <td class="nowrap">Dec 2, 2026 12:26 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱224.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-67.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0012</b></td>
+          <td class="nowrap">Dec 2, 2026 4:17 PM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱120.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-66.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0011</b></td>
+          <td class="nowrap">Dec 2, 2026 8:29 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱315.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-65.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0010</b></td>
+          <td class="nowrap">Dec 2, 2026 10:32 AM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱260.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-64.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0009</b></td>
+          <td class="nowrap">Dec 2, 2026 2:42 PM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱220.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-63.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0008</b></td>
+          <td class="nowrap">Dec 2, 2026 1:32 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱260.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-62.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0007</b></td>
+          <td class="nowrap">Dec 2, 2026 4:23 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱380.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-61.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0006</b></td>
+          <td class="nowrap">Dec 2, 2026 4:40 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱380.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-60.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0005</b></td>
+          <td class="nowrap">Dec 2, 2026 12:35 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱245.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-59.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0004</b></td>
+          <td class="nowrap">Dec 2, 2026 1:19 PM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱75.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-58.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0003</b></td>
+          <td class="nowrap">Dec 2, 2026 11:42 AM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱280.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-57.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0002</b></td>
+          <td class="nowrap">Dec 2, 2026 10:30 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱250.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-56.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261202-0001</b></td>
+          <td class="nowrap">Dec 2, 2026 2:31 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱75.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-55.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0013</b></td>
+          <td class="nowrap">Dec 1, 2026 4:35 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱295.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-54.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0012</b></td>
+          <td class="nowrap">Dec 1, 2026 5:31 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱90.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-53.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0011</b></td>
+          <td class="nowrap">Dec 1, 2026 9:27 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱90.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-52.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0010</b></td>
+          <td class="nowrap">Dec 1, 2026 4:37 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱70.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-51.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0009</b></td>
+          <td class="nowrap">Dec 1, 2026 9:26 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱640.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-50.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0008</b></td>
+          <td class="nowrap">Dec 1, 2026 12:14 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱460.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-49.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0007</b></td>
+          <td class="nowrap">Dec 1, 2026 8:35 AM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱255.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-48.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0006</b></td>
+          <td class="nowrap">Dec 1, 2026 10:41 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱215.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-47.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0005</b></td>
+          <td class="nowrap">Dec 1, 2026 8:56 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱120.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-46.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0004</b></td>
+          <td class="nowrap">Dec 1, 2026 1:55 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱96.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-45.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0003</b></td>
+          <td class="nowrap">Dec 1, 2026 11:40 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱140.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-44.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0002</b></td>
+          <td class="nowrap">Dec 1, 2026 4:46 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱480.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-43.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261201-0001</b></td>
+          <td class="nowrap">Dec 1, 2026 3:36 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱296.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-42.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0015</b></td>
+          <td class="nowrap">Nov 30, 2026 8:44 AM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱340.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-41.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0014</b></td>
+          <td class="nowrap">Nov 30, 2026 9:08 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱310.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-40.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0013</b></td>
+          <td class="nowrap">Nov 30, 2026 3:15 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱130.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-39.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0012</b></td>
+          <td class="nowrap">Nov 30, 2026 3:12 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱168.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-38.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0011</b></td>
+          <td class="nowrap">Nov 30, 2026 9:47 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱104.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-37.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0010</b></td>
+          <td class="nowrap">Nov 30, 2026 1:46 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱490.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-36.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0009</b></td>
+          <td class="nowrap">Nov 30, 2026 10:45 AM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱250.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-35.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0008</b></td>
+          <td class="nowrap">Nov 30, 2026 10:26 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱375.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-34.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0007</b></td>
+          <td class="nowrap">Nov 30, 2026 3:18 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱135.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-33.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0006</b></td>
+          <td class="nowrap">Nov 30, 2026 4:55 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱480.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-32.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0005</b></td>
+          <td class="nowrap">Nov 30, 2026 9:04 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱400.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-31.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0004</b></td>
+          <td class="nowrap">Nov 30, 2026 1:33 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱228.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-30.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0003</b></td>
+          <td class="nowrap">Nov 30, 2026 4:56 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱420.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-29.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0002</b></td>
+          <td class="nowrap">Nov 30, 2026 12:25 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱370.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-28.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261130-0001</b></td>
+          <td class="nowrap">Nov 30, 2026 11:19 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱90.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-27.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0012</b></td>
+          <td class="nowrap">Nov 29, 2026 10:29 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱285.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-26.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0011</b></td>
+          <td class="nowrap">Nov 29, 2026 9:28 AM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱260.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-25.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0010</b></td>
+          <td class="nowrap">Nov 29, 2026 4:10 PM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱250.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-24.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0009</b></td>
+          <td class="nowrap">Nov 29, 2026 9:22 AM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱110.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-23.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0008</b></td>
+          <td class="nowrap">Nov 29, 2026 12:46 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱370.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-22.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0007</b></td>
+          <td class="nowrap">Nov 29, 2026 11:19 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱140.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-21.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0006</b></td>
+          <td class="nowrap">Nov 29, 2026 9:33 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱240.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-20.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0005</b></td>
+          <td class="nowrap">Nov 29, 2026 4:48 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱135.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-19.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0004</b></td>
+          <td class="nowrap">Nov 29, 2026 1:19 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱120.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-18.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0003</b></td>
+          <td class="nowrap">Nov 29, 2026 12:18 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱350.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-17.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0002</b></td>
+          <td class="nowrap">Nov 29, 2026 5:09 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱96.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-16.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261129-0001</b></td>
+          <td class="nowrap">Nov 29, 2026 3:31 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱110.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-15.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0014</b></td>
+          <td class="nowrap">Nov 28, 2026 4:47 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱592.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-14.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0013</b></td>
+          <td class="nowrap">Nov 28, 2026 4:16 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱490.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-13.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0012</b></td>
+          <td class="nowrap">Nov 28, 2026 3:05 PM</td>
+          <td>admin</td>
+          <td>GCASH</td>
+          <td class="right num">₱240.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-12.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0011</b></td>
+          <td class="nowrap">Nov 28, 2026 9:22 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱170.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-11.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0010</b></td>
+          <td class="nowrap">Nov 28, 2026 9:00 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱130.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-10.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0009</b></td>
+          <td class="nowrap">Nov 28, 2026 5:51 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱380.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-9.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0008</b></td>
+          <td class="nowrap">Nov 28, 2026 9:10 AM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱260.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-8.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0007</b></td>
+          <td class="nowrap">Nov 28, 2026 4:20 PM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱230.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-7.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0006</b></td>
+          <td class="nowrap">Nov 28, 2026 4:57 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱328.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-6.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0005</b></td>
+          <td class="nowrap">Nov 28, 2026 5:59 PM</td>
+          <td>cashier</td>
+          <td>GCASH</td>
+          <td class="right num">₱250.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-5.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0004</b></td>
+          <td class="nowrap">Nov 28, 2026 9:45 AM</td>
+          <td>cashier</td>
+          <td>CASH</td>
+          <td class="right num">₱320.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-4.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0003</b></td>
+          <td class="nowrap">Nov 28, 2026 5:50 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱395.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-3.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0002</b></td>
+          <td class="nowrap">Nov 28, 2026 3:24 PM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱248.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-2.html">Receipt</a></td>
+        </tr>
+              <tr>
+          <td class="nowrap"><b>AGP-20261128-0001</b></td>
+          <td class="nowrap">Nov 28, 2026 10:34 AM</td>
+          <td>admin</td>
+          <td>CASH</td>
+          <td class="right num">₱200.00</td>
+          <td><span class="badge badge--ok">completed</span></td>
+          <td class="right"><a href="receipt-1.html">Receipt</a></td>
+        </tr>
+            </tbody>
+    </table>
+      </div>
+</main>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/demo.js"></script>
+</body>
+</html>

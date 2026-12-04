@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="demo" content="1"><meta name="csrf-name" content="csrf_pos">
+  <meta name="csrf-hash" content="18ed2a87ec6162a670ea6687bf6f83fd">
+  <title>POS · Agape Coffee POS</title>
+  <link rel="stylesheet" href="assets/css/pos.css">
+</head>
+<body class="pos-page">
+<header class="bar">
+  <a class="bar__brand" href="index.html">Agape <span>Coffee</span> POS</a>
+  <nav aria-label="Main">
+    <a href="index.html" class="on" aria-current="page">POS</a>
+    <a href="orders.html">Orders</a>
+          <a href="menu.html">Menu</a>
+      <a href="inventory.html">Inventory<span class="pill" title="Items low on stock">1</span></a>
+      <a href="reports.html">Reports</a>
+      <a href="users.html">Users</a>
+      </nav>
+    <div class="bar__user">
+    <span>Store Admin · admin</span>
+    <a href="account.html">Password</a>
+    <form action="login.html" class="inline" method="post" accept-charset="utf-8">
+                                        
+<button type="submit">Sign out</button></form>  </div>
+  </header>
+<div class="pos" id="pos"
+     data-checkout="demo-checkout"
+     data-receipt="receipt"
+     data-admin="1">
+
+  <section class="pos__menu" aria-label="Menu">
+    <div class="pos__tools">
+      <label class="sr" for="q">Search the menu</label>
+      <input id="q" type="search" placeholder="Search menu…  (press / to focus)" autocomplete="off">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Categories">
+        <button type="button" class="on" data-cat="0" role="tab" aria-selected="true">All</button>
+                  <button type="button" data-cat="1" role="tab" aria-selected="false">Espresso</button>
+                  <button type="button" data-cat="2" role="tab" aria-selected="false">Cold Coffee</button>
+                  <button type="button" data-cat="3" role="tab" aria-selected="false">Non-Coffee</button>
+                  <button type="button" data-cat="4" role="tab" aria-selected="false">Pastries</button>
+              </div>
+    </div>
+    <div class="items" id="items" aria-live="polite"></div>
+  </section>
+
+  <aside class="cart" aria-label="Current order">
+    <div class="cart__head"><h2>Current order</h2><button type="button" class="btn btn--ghost btn--sm" id="clear">Clear</button></div>
+    <div class="cart__body">
+      <ul class="lines" id="lines"></ul>
+      <p class="empty" id="empty">Tap an item to start an order.</p>
+    </div>
+    <div class="cart__foot">
+      <div class="sumrow"><span>Subtotal</span><span class="num" id="sub">₱0.00</span></div>
+      <div class="sumrow" id="discrow" hidden><span id="disclabel">Discount</span><span class="num" id="disc">−₱0.00</span></div>
+
+      <fieldset class="seg" style="border:0;padding:0;margin:0" aria-label="Discount">
+        <label><input type="radio" name="disc" value="none" checked><span>No discount</span></label>
+        <label><input type="radio" name="disc" value="senior"><span>Senior/PWD 20%</span></label>
+                <label><input type="radio" name="disc" value="percent"><span>Custom %</span></label>
+        <label><input type="radio" name="disc" value="amount"><span>Custom ₱</span></label>
+              </fieldset>
+      <input type="number" id="discval" min="0" step="0.01" placeholder="Discount value" aria-label="Custom discount value" hidden>
+
+      <div class="sumrow total"><span>Total</span><span class="num" id="total">₱0.00</span></div>
+
+      <fieldset class="seg" style="border:0;padding:0;margin:0" aria-label="Payment method">
+        <label><input type="radio" name="pay" value="cash" checked><span>Cash</span></label>
+        <label><input type="radio" name="pay" value="gcash"><span>GCash</span></label>
+      </fieldset>
+
+      <div id="cashbox">
+        <label for="tender">Cash received</label>
+        <input type="number" id="tender" min="0" step="0.01" inputmode="decimal" placeholder="0.00">
+        <div class="quick" id="quick" style="margin-top:8px"></div>
+        <div class="change" id="changerow" style="margin-top:8px"><span id="changelabel">Change</span><span class="num" id="change">₱0.00</span></div>
+      </div>
+      <div id="gcashbox" hidden>
+        <label for="ref">GCash reference no.</label>
+        <input type="text" id="ref" maxlength="60" autocomplete="off" placeholder="e.g. 1234 567 890">
+      </div>
+
+    </div>
+    <div class="cart__pay">
+      <p class="msg" id="msg" role="alert"></p>
+      <button type="button" class="btn charge" id="charge" disabled style="width:100%">Charge ₱0.00</button>
+    </div>
+  </aside>
+</div>
+
+<dialog id="done" aria-labelledby="done-title">
+  <h2 id="done-title">Order complete</h2>
+  <p class="muted" id="done-no"></p>
+  <p class="muted" style="margin:14px 0 0">Change due</p>
+  <p class="big num" id="done-change">₱0.00</p>
+  <div class="actions">
+    <a class="btn btn--ghost" id="done-receipt" href="#" target="_blank" rel="noopener">Print receipt</a>
+    <button type="button" class="btn" id="done-new">New order</button>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalog">[{"id":1,"category_id":1,"name":"Americano","price":90,"track_stock":0,"stock":0,"low_stock_threshold":5},{"id":2,"category_id":1,"name":"Cappuccino","price":110,"track_stock":0,"stock":0,"low_stock_threshold":5},{"id":3,"category_id":1,"name":"Latte","price":120,"track_stock":0,"stock":0,"low_stock_threshold":5},{"id":4,"category_id":1,"name":"Mocha","price":135,"track_stock":0,"stock":0,"low_stock_threshold":5},{"id":6,"category_id":2,"name":"Caramel Macchiato","price":140,"track_stock":0,"stock":0,"low_stock_threshold":5},{"id":7,"category_id":2,"name":"Cold Brew","price":120,"track_stock":0,"stock":0,"low_stock_threshold":5},{"id":5,"category_id":2,"name":"Spanish Latte","price":130,"track_stock":0,"stock":0,"low_stock_threshold":5},{"id":9,"category_id":3,"name":"Hot Chocolate","price":110,"track_stock":0,"stock":0,"low_stock_threshold":5},{"id":8,"category_id":3,"name":"Matcha Latte","price":140,"track_stock":0,"stock":0,"low_stock_threshold":5},{"id":12,"category_id":4,"name":"Banana Bread","price":70,"track_stock":1,"stock":4,"low_stock_threshold":4},{"id":11,"category_id":4,"name":"Blueberry Muffin","price":75,"track_stock":1,"stock":15,"low_stock_threshold":5},{"id":10,"category_id":4,"name":"Butter Croissant","price":85,"track_stock":1,"stock":20,"low_stock_threshold":5}]</script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/pos.js"></script><script src="assets/js/demo.js"></script>
+</body>
+</html>

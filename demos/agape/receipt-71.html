@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Receipt AGP-20261203-0001</title>
+  <link rel="stylesheet" href="assets/css/pos.css">
+</head>
+<body>
+<div class="receipt-wrap">
+      <div class="noprint">
+    <button class="btn" type="button" onclick="window.print()">Print</button>
+    <a class="btn btn--ghost" href="#">All orders</a>
+    <a class="btn btn--ghost" href="#">Back to POS</a>
+  </div>
+
+  <article class="receipt" aria-label="Receipt">
+        <h1>AGAPE COFFEE</h1>
+    <p class="c" style="margin:2px 0 0">Thank you for your order!</p>
+    <hr>
+    <table>
+      <tr><td>Order</td><td>AGP-20261203-0001</td></tr>
+      <tr><td>Date</td><td>Dec 3, 2026 9:03 AM</td></tr>
+      <tr><td>Cashier</td><td>Sample Cashier</td></tr>
+    </table>
+    <hr>
+    <table>
+              <tr><td>1 × Spanish Latte<br><span style="color:#555">@ ₱130.00</span></td><td>₱130.00</td></tr>
+              <tr><td>1 × Latte<br><span style="color:#555">@ ₱120.00</span></td><td>₱120.00</td></tr>
+          </table>
+    <hr>
+    <table>
+      <tr><td>Subtotal</td><td>₱250.00</td></tr>
+      <tr><td>Senior/PWD 20%</td><td>−₱50.00</td></tr>      <tr class="tot"><td>TOTAL</td><td>₱200.00</td></tr>
+              <tr><td>Cash</td><td>₱200.00</td></tr>
+        <tr><td>Change</td><td>₱0.00</td></tr>
+          </table>
+    <hr>
+    <p class="c" style="margin:0;font-size:11px">This is an acknowledgement slip only,<br>not an official receipt.</p>
+      </article>
+
+    <div class="card noprint" style="margin-top:16px">
+    <h2>Void this order</h2>
+    <p class="muted small">Marks the order as voided, removes it from reports and puts tracked stock back.</p>
+    <form action="#" data-confirm="Void AGP-20261203-0001? This cannot be undone." method="post" accept-charset="utf-8">
+                                                             
+      <div class="field"><label for="why">Reason</label><input id="why" type="text" name="reason" required minlength="3" maxlength="200" placeholder="e.g. Wrong item rung up"></div>
+      <button class="btn btn--danger" type="submit">Void order</button>
+    </form>  </div>
+  </div>
+<script src="assets/js/demo.js"></script>
+</body>
+</html>
