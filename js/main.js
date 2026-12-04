@@ -101,7 +101,7 @@
 
       var shot;
       if (p.image) {
-        shot = el('div', { class: 'shot' }, [el('img', { src: p.image, alt: p.title + ' screenshot', loading: 'lazy' })]);
+        shot = el('div', { class: 'shot shot--img' }, [el('img', { src: p.image, alt: p.imageAlt || (p.title + ' screenshot'), loading: 'lazy' })]);
       } else {
         shot = el('div', { class: 'shot', role: 'img', 'aria-label': 'Placeholder wireframe: no screenshot added yet' }, [
           el('div', { class: 'shot__wire' }, [
@@ -129,7 +129,11 @@
       ]);
 
       var panel = el('div', { class: 'proj__panel', id: id + '-panel', role: 'region', 'aria-labelledby': id + '-btn' }, [
-        el('div', {}, [el('div', { class: 'proj__body' }, [el('div', { class: 'proj__shot' }, [shot]), info])])
+        el('div', {}, [el('div', { class: 'proj__body' }, [el('div', { class: 'proj__shot' }, [shot].concat(
+          (p.gallery && p.gallery.length) ? [el('div', { class: 'gallery' }, p.gallery.map(function (g) {
+            return el('a', { href: g.src, target: '_blank', rel: 'noopener noreferrer', 'aria-label': 'Open larger: ' + g.alt }, [el('img', { src: g.src, alt: g.alt, loading: 'lazy' })]);
+          }))] : [],
+          p.imageNote ? [el('p', { class: 'shot__note', text: p.imageNote })] : [])), info])])
       ]);
       panel.inert = true;
 

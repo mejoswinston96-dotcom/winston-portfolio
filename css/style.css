@@ -232,6 +232,8 @@ code { font-family: var(--font-mono); font-size: .85em; background: var(--paper-
 
 .shot { position: relative; aspect-ratio: 16 / 11; border: 1px solid var(--line); background: var(--paper-2); overflow: hidden; }
 .shot img { width: 100%; height: 100%; object-fit: cover; }
+.shot--img { aspect-ratio: auto; }
+.shot--img img { height: auto; }
 .shot__wire { position: absolute; inset: 0; padding: 14px; display: grid; grid-template-rows: auto 1fr auto; gap: 12px; }
 .shot__bar { display: flex; gap: 6px; }
 .shot__bar i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
@@ -397,6 +399,12 @@ body[data-view="design"] .grid-overlay { opacity: 1; }
   .film { height: auto; }
   .film__stage { position: relative; height: 80vh; }
 }
+
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.gallery a { display: block; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--paper-2); }
+.gallery img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; transition: transform .4s var(--ease); }
+.gallery a:hover img { transform: scale(1.04); }
+.shot__note { margin-top: 8px; font-family: var(--font-mono); font-size: .72rem; color: var(--ink-2); line-height: 1.5; }
 
 /* 15. MOTION LAYER --------------------------------------------------------- */
 /* split-text headlines: each word rises out of a mask */
