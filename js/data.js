@@ -37,6 +37,10 @@ window.PORTFOLIO = {
   // Example: 'https://formspree.io/f/xxxxxxx'. Leave '' and the form validates but does NOT send.
   formEndpoint: '',
 
+  // Scroll film. Leave video empty to use the drawn animation.
+  // To use your own clip: put an .mp4 in assets/video/ and set video: 'assets/video/film.mp4'
+  film: { video: '', poster: '' },
+
   skills: [
     { group: 'Frontend', items: [
       { name: 'HTML',       status: 'build',   note: 'Semantic markup for pages and forms.' },

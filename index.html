@@ -31,6 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cursor.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Winston Mejos","jobTitle":"Aspiring Software Developer & UI/UX Designer","alumniOf":{"@type":"CollegeOrUniversity","name":"ICI College"},"address":{"@type":"PostalAddress","addressLocality":"Santa Maria","addressCountry":"PH"}}
   </script>
@@ -116,9 +117,38 @@
 
       <div class="wrap hero__foot">
         <p class="mono muted">Web &amp; software development · UI/UX design</p>
-        <a class="mono muted scrollcue" href="#about">Scroll <span aria-hidden="true">↓</span></a>
+        <a class="mono muted scrollcue" href="#film">Scroll <span aria-hidden="true">↓</span></a>
       </div>
     </section>
+
+    <!-- ============ SCROLL FILM ============ -->
+    <section class="film" id="film" aria-labelledby="film-title" data-d="Scroll film / pinned 520vh" data-c="section.film">
+      <div class="film__stage">
+        <canvas aria-hidden="true"></canvas>
+        <h2 id="film-title" class="sr-only">How I work: sketch, structure, build, ship</h2>
+        <div class="film__cap wrap" aria-hidden="true">
+          <p class="mono film__kicker">Scroll to play</p>
+          <p class="film__line"><span class="mono film__num">01</span> <span class="film__title display">Sketch</span></p>
+          <p class="film__text">Every project starts as rough lines and a question.</p>
+        </div>
+        <div class="film__hud wrap" aria-hidden="true">
+          <div class="film__track"><span class="film__fill"></span>
+            <i class="film__step is-on" style="left:0%"></i><i class="film__step" style="left:25%"></i><i class="film__step" style="left:50%"></i><i class="film__step" style="left:75%"></i>
+          </div>
+          <p class="mono film__time">00:00 / 00:16</p>
+        </div>
+      </div>
+      <p class="sr-only">An animation of a web page being sketched as a wireframe, filled in with real content, built with HTML and CSS, and then shipped live.</p>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>UI/UX design <i>✦</i> Web development <i>✦</i> PHP <i>✦</i> MySQL <i>✦</i> C# <i>✦</i> Interface craft <i>✦</i> </span>
+        <span>UI/UX design <i>✦</i> Web development <i>✦</i> PHP <i>✦</i> MySQL <i>✦</i> C# <i>✦</i> Interface craft <i>✦</i> </span>
+        <span>UI/UX design <i>✦</i> Web development <i>✦</i> PHP <i>✦</i> MySQL <i>✦</i> C# <i>✦</i> Interface craft <i>✦</i> </span>
+      </div>
+    </div>
 
     <!-- ============ ABOUT ============ -->
     <section class="section" id="about" aria-labelledby="about-title">
@@ -275,5 +305,8 @@
 
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/film.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/cursor.js"></script>
 </body>
 </html>

@@ -368,6 +368,58 @@ body[data-view="design"] .grid-overlay { opacity: 1; }
 @keyframes wipe { to { clip-path: inset(0 0 0 0); } }
 @keyframes loader-out { to { opacity: 0; visibility: hidden; } }
 
+/* 14. SCROLL FILM ---------------------------------------------------------- */
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.film { position: relative; height: 520vh; border-top: 1px solid var(--line); background: var(--paper); }
+.film__stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.film canvas, .film video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.film video { object-fit: cover; }
+.film__cap { position: absolute; left: 0; right: 0; top: calc(var(--nav-h) + clamp(16px, 3vh, 40px)); margin-inline: auto; pointer-events: none; }
+.film__kicker { color: var(--accent-text); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 10px; }
+.film__line { display: flex; align-items: baseline; gap: 14px; }
+.film__num { color: var(--ink-2); font-size: .8rem; }
+.film__title { font-size: clamp(2.2rem, 5.5vw, 4.5rem); line-height: 1; letter-spacing: -.02em; }
+.film__text { margin-top: 8px; color: var(--ink-2); max-width: 44ch; font-size: clamp(.95rem, 1.4vw, 1.1rem); }
+.film__hud { position: absolute; left: 0; right: 0; bottom: clamp(18px, 4vh, 40px); margin-inline: auto; display: flex; align-items: center; gap: 20px; pointer-events: none; }
+.film__track { position: relative; flex: 1; height: 2px; background: var(--line); }
+.film__fill { position: absolute; inset: 0; background: var(--accent); transform-origin: left; transform: scaleX(0); }
+.film__step { position: absolute; top: 50%; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: var(--paper); border: 1.5px solid var(--ink-2); transition: background-color .2s, border-color .2s; }
+.film__step.is-on { background: var(--accent); border-color: var(--accent); }
+@media (min-width: 760px) { .film__hud { padding-right: calc(var(--gutter) + 240px); } }
+.film__time { font-size: .75rem; color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 759px) {
+  .film { height: 420vh; }
+  .film__cap { top: calc(var(--nav-h) + 12px); }
+  .film__text { display: none; }
+  .film__hud { bottom: 88px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .film { height: auto; }
+  .film__stage { position: relative; height: 80vh; }
+}
+
+/* 15. MOTION LAYER --------------------------------------------------------- */
+/* split-text headlines: each word rises out of a mask */
+.js .reveal.split { opacity: 1; transform: none; transition: none; }
+.w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 .06em .14em; margin: 0 -.06em -.14em; }
+.wi { display: inline-block; transform: translateY(112%) rotate(4deg); transform-origin: 0 100%; transition: transform 1s var(--ease); transition-delay: calc(var(--i) * 55ms); will-change: transform; }
+.split.in .wi { transform: none; }
+.fx-off .wi { transform: none; }
+/* scroll-scrubbed quote */
+.js .reveal.scrub { opacity: 1; transform: none; transition: none; }
+.sw { display: inline; }
+.sw__i { opacity: .14; transition: opacity .15s linear; }
+.fx-off .sw__i { opacity: 1; }
+/* marquee */
+.marquee { overflow: hidden; border-top: 1px solid var(--line); padding-block: clamp(18px, 3vw, 40px); background: var(--paper); }
+.marquee__track { display: flex; width: max-content; will-change: transform; }
+.marquee__track span { font-family: var(--font-display); font-size: clamp(3rem, 10vw, 9rem); line-height: 1; letter-spacing: -.02em; white-space: pre; padding-right: .3em; }
+.marquee__track i { font-style: normal; color: var(--accent); font-size: .6em; vertical-align: .18em; padding-inline: .25em; }
+/* invert the contact section for contrast */
+.section--contact { --paper: #13110F; --paper-2: #1D1A17; --ink: #F1EEE7; --ink-2: #B9B3A8; --line: rgba(241,238,231,.2); --accent: #FF6A45; --accent-text: #FF7F5E; --on-accent: #13110F; background: var(--paper); color: var(--ink); }
+[data-theme="dark"] .section--contact { --paper: #F1EEE7; --paper-2: #E8E4DA; --ink: #13110F; --ink-2: #55504A; --line: rgba(19,17,15,.2); --accent: #D63D17; --accent-text: #B8330F; --on-accent: #FFFFFF; }
+.hero__copy, .portrait { will-change: transform; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
