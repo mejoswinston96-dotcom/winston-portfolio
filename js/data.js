@@ -93,7 +93,7 @@ window.PORTFOLIO = {
       ],
       tech: ['PHP', 'CodeIgniter', 'MySQL', 'JavaScript'],
       image: '',        // e.g. 'assets/img/pet-vax.jpg'. Empty shows a wireframe placeholder.
-      liveUrl: '',      // empty = shown as "Not published yet"
+      liveUrl: 'https://docjenveterinaryclinic.ct.ws/auth/login.php',
       sourceUrl: '',    // empty = shown as "Not added yet"
     },
     {
